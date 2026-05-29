@@ -1,0 +1,287 @@
+* {margin: 0;
+    padding: 0;
+    box-sizing: border-box;}
+
+body {display: flex;
+    z-index: -1;}
+
+#author{object-fit: cover;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    left: 90px;
+    top: 60px;
+    margin-top: 30px;}
+
+#divEsquerda {background-color: #f5f1f1;
+    width: 21%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: sticky;
+    top: 0%;}
+
+.a{margin: 0;
+    padding: 0;
+    text-decoration: none;
+    left: 7%;
+    color: black;}
+
+#menu{margin-top: 30px;
+    list-style: none;
+    font-size: 18px;
+    padding: 10px 0px;
+    font-family: "Montserrat", Arial, sans-serif;
+    text-align: center;
+    font-weight: 700;}
+
+#menu>li {margin-bottom: 28px;}
+
+#Newsletter{font-size: 11px;
+    margin-top: 250px;
+    font-family: "Poppins", Arial, sans-serif;
+    text-align: center;}
+
+#Form{height: 5vh;
+    width: 20vh;}
+
+
+
+
+
+#imgEsquerda {height: 100vh;
+    width: 50%;
+    object-fit: cover;}
+
+.Smith{bottom: 100px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 70px;
+    color: #EDEDED;
+    margin-top: 40px;
+    position: relative;
+    top: 1em;
+    width: 600px;
+    right: 50px;}
+ 
+#txtDireita{font-family: "Montserrat", Arial, sans-serif;
+    font-size: 18px;
+    color: #bfbfbf;
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    margin-top: 90px;
+    margin-left: 67px;}
+
+.hello{position: relative;
+    z-index: 2;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 26px;
+    font-weight: 100;}
+
+.txtLouie{position: relative;
+    z-index: 2;
+    font-size: 40px;
+    color: rgb(0, 0, 0);
+    margin-top: 10px;
+    font-family: "Poppins", Arial, sans-serif;}
+
+.txtLouie>span{color: #CCB78F}
+
+.textao{position: relative;
+    z-index: 2;
+    color: #999999;
+    font-size: 18px;
+    font-weight: 200;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;}
+
+#assinatura{z-index: 2;
+    font-size: 40px;
+    left: 50px;
+    margin-top: 30px;
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-weight: 200;
+    color: #000000;}
+
+.icons {z-index: 2;
+    left: 60px;}
+
+.tw{width: 30px;
+    height: 30px;}
+
+.face{width: 30px;
+    height: 30px;
+    margin-left: 20px;}
+
+.insta{width: 30px;
+    height: 30px;
+    margin-left: 20px;}
+
+
+
+
+.fotos{background-color: #ffffff;
+    width: 1550px;
+    height: 330px;}
+
+#cima{display: flex;
+    height: 100vh;}
+
+.follow{font-size: 16px;
+    font-family: "Poppins", Arial, sans-serif;
+    letter-spacing: 3px;
+    color: #000000CC;
+    margin: 0px 0px 24px;
+    z-index: 2;
+    text-align: center;
+    margin-top: 75px;}
+
+.imgFlex{display: flex;
+    margin-left: 13%}
+
+.flex img{object-fit: cover;}
+
+.imgMulher{z-index: 2;
+    width: 230px;
+    height: 200px;
+    left: 150px;}
+
+.imgMdois{z-index: 2;
+    width: 230px;
+    height: 200px;
+    left: 150px;}
+
+.imgMtres{z-index: 2;
+    width: 230px;
+    height: 200px;
+    left: 150px;}
+
+.imgMquatro{z-index: 2;
+    width: 230px;
+    height: 200px;
+    left: 150px;}
+
+.imgMcinco{z-index: 2;
+    width: 230px;
+    height: 200px;
+    left: 150px;}
+
+.fotos>img {margin: -2px;
+    object-fit: cover;}
+
+.rodape{background-color: #242423;
+    height: 540px;
+    padding: 100px 200px;}
+
+.inventario img{object-fit: cover;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin: 0;}
+
+.fotosrodape{left: 22%;
+    margin-top: 40px;
+    z-index: 2;}
+
+.fotosrodape>img{width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin: 0;}
+
+.imgUm{z-index: 2;
+    width: 70px;
+    height: 80px;}
+
+.imgDois{z-index: 2;
+    width: 70px;
+    height: 80px;}
+
+.imgTres{z-index: 2;
+    width: 70px;
+    height: 80px;}
+
+.imgQuatro{z-index: 2;
+    width: 70px;
+    height: 80px;}
+
+.imgCinco{z-index: 2;
+    width: 70px;
+    height: 80px;}
+
+.imgSeis{z-index: 2;
+    width: 70px;
+    height: 80px;}
+
+.recent{z-index: 2;
+    color: #ffffff;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 16px;
+    letter-spacing: 4px;}
+    
+.archives{z-index: 2;
+    color: #ffffff;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 16px;
+    letter-spacing: 4px;}
+    
+.questions{z-index: 2;
+    color: #ffffff;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 16px;
+    letter-spacing: 4px;}
+
+.questions>h1{font-size: 16px;
+    font-family: "Poppins", Arial, sans-serif;
+    letter-spacing: 4px;
+    color: #ffffff;
+    margin: 0;}
+
+.lista-archives{list-style: none;
+    margin-top: 40px;
+    padding: 0;
+    width: 250px;}
+
+.lista-archives>li{color: #999999;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 14px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #333333;
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: space-between;}
+
+.lista-archives>span {color: #666666;}
+
+.bloco-contato{top: 40px;
+    width: 280px;}
+
+.bloco-contato>p{color: #999999;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 14px;
+    margin-bottom: 25px;
+    line-height: 1.5;}
+
+.archives-conteudo{margin-top: 40px;
+    z-index: 2;}
+
+.questions-conteudo{width: 280px;
+    z-index: 2;}
+
+.questions-conteudo>p{color: #999999;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.5;}
+
+.finalRodape{background: #242423;}
+
+.copyright {color: #FFFFFF80;
+    font-size: 14px;
+    font-weight: normal;
+    font-family: "Montserrat", Arial, sans-serif;
+    margin-top: 40px;}
+
+.itensRodape{display: flex;
+    justify-content: space-between;}
